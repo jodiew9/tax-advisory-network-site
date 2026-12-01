@@ -1231,5 +1231,40 @@ module.exports = [
     "pricingNote": "Pricing is agreed before work starts. There is no hourly billing.",
     "website": "https://www.rivet.tax/personal-tax",
     "privacyPolicy": "https://www.rivet.tax/privacy-policy"
+  },
+  {
+    "id": "bpm",
+    "airtableId": "recmNmPevUMadz9PG",
+    "name": "BPM LLP",
+    "country": "United States",
+    "flag": "🇺🇸",
+    "city": "San Francisco, CA (headquarters)",
+    "status": "Under Review",
+    "about": "BPM, founded in 1986, is one of the 40 largest accounting firms in the United States, with offices across California, Nevada, Oregon, Texas, Utah and Washington, as well as in Canada, the United Kingdom and India. Its tax professionals serve clients across technology, real estate, life sciences and private client services.",
+    "idealClient": "Individuals with complex tax situations, including equity compensation across multiple jurisdictions, cross-border planning, real estate, unique equity types, qualified small business stock (QSBS) and residency planning.",
+    "services": [
+      "Equity Compensation - RSU/ISO/NSO/ESPP",
+      "Equity Compensation - Multi-jurisdiction equity apportionment",
+      "Annual tax filing",
+      "Foreign account reporting",
+      "Estate & wealth transfer planning",
+      "Cross-border / expatriate tax",
+      "Business ownership / self-employment"
+    ],
+    "languages": "50+ languages spoken across the firm",
+    "years": "40+ years",
+    "yearsLabel": "Firm age",
+    "credentials": "CPA, CFP, Enrolled Agent, JD, Chartered Accountant",
+    "membership": "AICPA",
+    "consultFee": "Fee based: from USD 6,000 annually",
+    "consultFeeNote": "Free initial call (30–45 min)",
+    "consultProcess": "The initial consultation is free and typically lasts 30–45 minutes.",
+    "whatToBring": "A summary of your equity compensation and other investments, prior tax filings, and your current tax questions.",
+    "busySeason": "For annual tax filing by April 15, send your information by March 1. Capacity for new engagements may be limited March 1–April 15 and September 1–October 15.",
+    "responseTime": "1 week",
+    "pricingNote": "Flat-fee or project-based, typically from USD 6,000 annually.",
+    "website": "https://www.bpm.com",
+    "privacyPolicy": "https://www.bpm.com/privacy-policy/",
+    "locationSuffix": "(also Canada, United Kingdom and India)"
   }
 ];

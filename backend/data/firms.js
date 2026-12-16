@@ -1266,5 +1266,36 @@ module.exports = [
     "website": "https://www.bpm.com",
     "privacyPolicy": "https://www.bpm.com/privacy-policy/",
     "locationSuffix": "(also Canada, United Kingdom and India)"
+  },
+  {
+    "id": "bakertilly",
+    "airtableId": "recdrRc52sy3qT1mp",
+    "name": "Baker Tilly",
+    "country": "United States",
+    "flag": "🇺🇸",
+    "city": "Offices nationwide",
+    "status": "Under Review",
+    "about": "Baker Tilly is a US advisory, tax and accounting firm and an independent member of Baker Tilly International. Its Private Wealth practice serves high-net-worth individuals, families and family offices with tax planning and compliance, including individual, state, estate and gift, and international returns, as well as trust and estate planning, charitable giving and business succession. Tax services are provided by Baker Tilly Advisory Group, LP.",
+    "idealClient": "US members with complex needs beyond a standard tax professional session, such as estate and gift planning, significant equity or a liquidity event, multiple properties or investment accounts, international residency or foreign tax credit questions, or business succession.",
+    "services": [
+      "Equity Compensation - RSU/ISO/NSO/ESPP",
+      "Equity Compensation - Liquidity event planning (tender offer, IPO)",
+      "Annual tax filing",
+      "Estate & wealth transfer planning",
+      "Cross-border / expatriate tax",
+      "Business ownership / self-employment"
+    ],
+    "languages": "English",
+    "years": "Not specified",
+    "credentials": "Certified Public Accountants (CPAs)",
+    "membership": "Independent member of Baker Tilly International",
+    "consultFee": "Not specified",
+    "consultProcess": "Not specified",
+    "whatToBring": "Not specified",
+    "busySeason": "Not specified",
+    "responseTime": "1–2 weeks",
+    "pricingNote": "Not specified",
+    "website": "https://www.bakertilly.com/services/private-wealth",
+    "privacyPolicy": "https://www.bakertilly.com/legal-and-privacy"
   }
 ];

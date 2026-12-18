@@ -1073,7 +1073,7 @@ module.exports = [
       }
     ],
     "pricingNote": "Follow-up consultations, written memos, tax return preparation and other services are priced per engagement.",
-    "website": "https://www.williamfry.com/practice-area/tax/",
+    "website": "https://www.williamfry.com/practice-area/private-client/",
     "privacyPolicy": "https://www.williamfry.com/privacy-statement/"
   },
   {

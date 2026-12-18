@@ -1045,8 +1045,8 @@ module.exports = [
     "flag": "🇮🇪",
     "city": "Dublin (head office) · Cork",
     "status": "Under Review",
-    "about": "William Fry is an Irish law firm founded in 1847, with over 350 legal and tax professionals. Its tax department, William Fry Tax Advisors, brings tax lawyers, accountants and consultants into one team and advises individuals on private client and personal tax planning, employee benefits and remuneration, and personal tax compliance. It is the Taxand member firm in Ireland.",
-    "idealClient": "Ireland-resident employees with equity compensation, personal tax planning or cross-border tax questions, including cases that need combined legal and tax advice.",
+    "about": "William Fry is an Irish law firm founded in 1847, with over 350 legal and tax professionals. Its tax department, William Fry Tax Advisors, brings tax lawyers, accountants and consultants into one team and advises individuals on private client and personal tax planning, employee benefits and remuneration, and personal tax compliance. Its private client practice also covers wills and estate administration, trusts, asset protection, pre-nuptial agreements, powers of attorney and healthcare directives, philanthropy and inheritance tax. It is the Taxand member firm in Ireland.",
+    "idealClient": "Ireland-resident employees with equity compensation, personal tax planning or cross-border tax questions, including cases that need combined legal and tax advice, and members planning for estates, wills, trusts or inheritance.",
     "services": [
       "Equity Compensation - RSU/ISO/NSO/ESPP",
       "Equity Compensation - Liquidity event planning (tender offer, IPO)",

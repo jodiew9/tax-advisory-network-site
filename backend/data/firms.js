@@ -322,7 +322,7 @@ module.exports = [
     "flag": "🇮🇪",
     "city": "30 Upper Fitzwilliam Street, Dublin 2",
     "status": "Need MoU",
-    "about": "Gallagher Keane was founded in 2009 and is a two-partner firm owned by Conor Gallagher and Colin Keane, both qualified Chartered Accountants (Conor qualified with Deloitte and Colin with KPMG, both in 2003). The firm has 16 employees, most of them qualified accountants, with some currently sitting their final exams. Its areas of expertise are outsourced financial management, corporation tax, and personal tax.",
+    "about": "Gallagher Keane is a Dublin accounting firm, founded in 2009, offering personal tax, corporation tax and outsourced financial management. It prepares personal tax returns for employees, including those with equity compensation, and handles foreign account reporting.",
     "idealClient": "Gallagher Keane best serves straightforward single-country filers. The firm currently works with a number of Ireland-based corporations who recommend it to their employees for personal tax returns.",
     "services": [
       "Equity Compensation - RSU/ISO/NSO/ESPP",

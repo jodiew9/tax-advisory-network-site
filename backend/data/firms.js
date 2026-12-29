@@ -873,33 +873,35 @@ module.exports = [
       "Gyoseishoshi (Certified Administrative Procedures Legal Specialist), Japan"
     ],
     "membership": "Tokyo Certified Public Tax Accountants’ Association; Japanese Institute of Certified Public Accountants (JICPA)",
-    "consultFee": "60 min JPY 30,000",
-    "consultProcess": "Paid 60-minute consultation, in person (Tokyo) or online.",
+    "consultFee": "60 min JPY 30,000 + consumption tax",
+    "consultProcess": "Paid 60-minute consultation, in person (Tokyo) or online. The LearnLux referral rate applies to both initial and follow-up consultations for members referred through LearnLux concierge, and the firm confirms it when it first contacts you.",
     "whatToBring": "Recent Japanese and US tax returns, your withholding slip, equity award documents and brokerage statements, your Japan arrival and departure dates and visa status, a list of overseas accounts, and details of any upcoming liquidity event.",
     "busySeason": "February – mid-March (Japanese tax returns, due March 15) and early to mid-April (US filing deadline). Availability is also limited in late December – early January, Golden Week and mid-August.",
     "responseTime": "1–2 weeks",
     "pricingItems": [
       {
         "name": "Consultation (per 60-min session)",
-        "fee": "JPY 30,000 per 60-min session"
+        "fee": "JPY 30,000 + consumption tax (JPY 33,000 total)",
+        "description": "LearnLux referral rate, lower than the standard fee shown on the firm’s website."
       },
       {
         "name": "Monthly advisory",
-        "fee": "JPY 30,000/month",
+        "fee": "JPY 30,000/month + consumption tax",
         "description": "About 3 queries per month, by email or chat."
       },
       {
         "name": "Tax planning report (Japanese/English)",
-        "fee": "JPY 100,000–300,000"
+        "fee": "JPY 100,000–300,000 + consumption tax"
       },
       {
         "name": "Japanese income tax return (employment, equity, capital gains)",
-        "fee": "JPY 109,091–227,273"
+        "fee": "JPY 109,091–227,273 + consumption tax"
       }
     ],
     "pricingNote": "Fixed fee per engagement, quoted in writing after the initial consultation.",
     "website": "https://www.tokyoadvisory.com/en",
-    "privacyPolicy": "https://www.tokyoadvisory.com/en/privacy-policy"
+    "privacyPolicy": "https://www.tokyoadvisory.com/en/privacy-policy",
+    "consultFeeNote": "LearnLux referral rate (JPY 33,000 incl. tax)"
   },
   {
     "id": "withers",
